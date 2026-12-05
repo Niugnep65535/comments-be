@@ -1,3 +1,6 @@
-name = "guestbook-api"
+name = "comments-be"
 main = "index.js"
 compatibility_date = "2026-12-05"
+
+[vars]
+SUPABASE_URL = "https://crqvtykopgminnsyyico.supabase.co"
