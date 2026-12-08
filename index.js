@@ -59,7 +59,7 @@ export default {
 
         // 如果有人填站長信箱卻沒輸入正確 Token，直接擋掉冒充者
         if (email && email.toLowerCase() === 'penguin@niugnep.idv.tw' && !is_admin) {
-          return new Response(JSON.stringify({ error: '板主 Token 錯誤，請勿冒用站長信箱' }), {
+          return new Response(JSON.stringify({ error: '看起來你不是版主，但是我們還是可以給你一根香蕉🍌' }), {
             status: 403,
             headers: { ...corsHeaders, 'Content-Type': 'application/json' },
           });
